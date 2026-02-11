@@ -1,9 +1,9 @@
 [
     {
 		"name": "Barbarian encampment",
-		"turnsToBuild": 7,
+		"turnsToBuild": 5,
 		"terrainsCanBeBuiltOn": ["Land"],
-		"uniques": ["Unpillagable", "Excluded from map editor"],
+		"uniques": ["Unpillagable", "Excluded from map editor","Can be built outside your borders"],
         "civilopediaText": [{"text":"Home to uncivilized barbarians, will spawn a hostile unit from time to time"}]
 	}
 ]
